@@ -561,7 +561,7 @@ Pueden seguir trabajando localmente. Git guarda todo en su computadora. Cuando t
 - [Overleaf Git Integration](https://www.overleaf.com/learn/how-to/Git_integration): Documentación oficial
 - [Pro Git Book](https://git-scm.com/book/en/v2): Libro gratuito y oficial de Git
 - [KRR Group LaTeX Collaboration Guide](https://github.com/krr-up/latex-collaboration-guide): Guía de la Universidad de Potsdam
-- [Noble Lab: 10 Tips for Collaborative Writing](https://willfondrie.com/2024/02/10-tips-for-collaborative-writing-with-latex-and-github/): Universidad de Washington
+- [Noble Lab: 10 Tips for Collaborative Writing](https://wfondrie.com/2024/02/10-tips-for-collaborative-writing-with-latex-and-github/): Universidad de Washington
 
 ---
 

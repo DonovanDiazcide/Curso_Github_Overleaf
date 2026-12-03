@@ -126,7 +126,7 @@
 | Recurso | URL | Usado en |
 |---------|-----|----------|
 | KRR-UP Guide | https://github.com/krr-up/latex-collaboration-guide | Mejores prácticas |
-| Noble Lab Tips | https://willfondrie.com/2024/02/10-tips-for-collaborative-writing-with-latex-and-github/ | Tips colaboración |
+| Noble Lab Tips | https://wfondrie.com/2024/02/10-tips-for-collaborative-writing-with-latex-and-github/ | Tips colaboración |
 
 ---
 
